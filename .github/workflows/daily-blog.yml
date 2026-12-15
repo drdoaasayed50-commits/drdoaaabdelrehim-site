@@ -1,0 +1,33 @@
+name: Daily Educational & AI Blog Publisher
+
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-article:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate & publish daily bilingual article
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python scripts/daily_publish.py
+
+      - name: Commit & push new article
+        run: |
+          git config user.name "DrDoaa Auto-Publisher"
+          git config user.email "info@drdoaaabdelrehim.com"
+          git add data/articles.json scripts/keywords_queue.json sitemap.xml
+          git diff --cached --quiet || (git commit -m "chore: publish daily educational & AI article" && git push)

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المدونة الأكاديمية والذكاء الاصطناعي في التعليم | Blog — د. دعاء عبد الرحيم</title>
+  <meta name="description" content="مقالات وأدلة علمية وتطبيقية متخصصة في التعليم، التدريب، تطوير المناهج، البحث العلمي، وتوظيف الذكاء الاصطناعي في التعليم — د. دعاء عبد الرحيم." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .blog-hero { background: linear-gradient(135deg, #0a2540 0%, #133b63 100%); color: #fff; padding: 120px 0 54px; text-align: center; }
+    .blog-eyebrow { display: inline-block; background: rgba(245,158,11,0.18); color: #fef08a; border: 1px solid rgba(245,158,11,0.45); padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
+    .blog-hero h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 12px; color: #fff; }
+    .blog-hero p { color: #cbd5e1; max-width: 720px; margin: 0 auto; font-size: 1.08rem; line-height: 1.75; }
+    .blog-controls { padding: 26px 0 10px; background: #f8fafc; }
+    .controls-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { border: 1px solid #cbd5e1; background: #fff; color: var(--primary); padding: 8px 16px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; font-family: inherit; }
+    .pill.active, .pill:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .search-input { padding: 10px 16px; border-radius: 999px; border: 1px solid #cbd5e1; min-width: 260px; font-family: inherit; font-size: 0.95rem; outline: none; }
+    .search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(245,158,11,0.15); }
+    .articles-wrap { padding: 24px 0 70px; background: #f8fafc; min-height: 55vh; }
+    .articles-list { display: flex; flex-direction: column; gap: 26px; max-width: 960px; margin: 0 auto; }
+    .art-card { background: #fff; border-radius: 20px; padding: 32px; border: 1px solid #e2e8f0; box-shadow: 0 10px 28px rgba(10,37,64,0.05); border-top: 4px solid var(--accent); }
+    .art-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+    .art-tag { background: #eff6ff; color: var(--primary); padding: 5px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 800; }
+    .art-date { color: #64748b; font-size: 0.88rem; font-weight: 700; }
+    .art-title { font-size: 1.55rem; color: var(--primary); margin-bottom: 14px; line-height: 1.4; }
+    .art-quick { background: #fffbeb; border: 1px solid rgba(245,158,11,0.45); border-radius: 12px; padding: 14px 18px; margin-bottom: 18px; color: #1e293b; font-size: 0.98rem; line-height: 1.75; font-weight: 600; }
+    .art-body { color: #334155; line-height: 1.9; font-size: 1.03rem; }
+    .art-body h3 { color: var(--primary); margin: 20px 0 10px; font-size: 1.2rem; }
+    .art-body p { margin-bottom: 12px; }
+    .art-body ul { padding-inline-start: 22px; margin-bottom: 14px; }
+    .art-body li { margin-bottom: 6px; }
+    .art-cta { margin-top: 18px; padding-top: 16px; border-top: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .btn-wa-art { display: inline-flex; align-items: center; gap: 8px; background: var(--primary); color: #fff; padding: 10px 22px; border-radius: 10px; text-decoration: none; font-weight: 700; transition: 0.2s; }
+    .btn-wa-art:hover { background: var(--accent); color: var(--primary); }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index-ar.html" class="brand-logo" style="text-decoration:none;">
+        <div class="logo-icon" style="position:relative;display:inline-block;"><i class="fas fa-graduation-cap"></i><i class="fas fa-star tiny-star"></i></div>
+        <div class="logo-text">
+          <span class="logo-title" id="brandTitle">د. دعاء عبد الرحيم</span>
+          <span class="logo-subtitle" id="brandSub">دكتوراه الفلسفة في التربية</span>
+        </div>
+      </a>
+      <ul class="nav-links" style="display:flex;gap:1.2rem;align-items:center;">
+        <li><a href="index-ar.html" id="navHome">الرئيسية</a></li>
+        <li><a href="blog.html" class="active" id="navBlog">المدونة</a></li>
+        <li><a href="privacy.html" id="navPrivacy">الخصوصية</a></li>
+        <li><a href="terms.html" id="navTerms">الشروط</a></li>
+        <li><button id="langToggle" style="background:var(--accent);color:var(--primary);border:none;padding:6px 16px;border-radius:20px;font-weight:800;cursor:pointer;">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="blog-hero">
+    <div class="container">
+      <span class="blog-eyebrow" id="blogEyebrow">مقالات أكاديمية وتطبيقية يومية باللغتين العربية والإنجليزية</span>
+      <h1 id="blogTitle">مدونة المعرفة التربوية والذكاء الاصطناعي في التعليم</h1>
+      <p id="blogSub">أبحاث وأدلة عملية متخصصة في تطوير التعليم والمناهج، البحث العلمي، التدريب الأكاديمي، وتوظيف تقنيات الذكاء الاصطناعي.</p>
+    </div>
+  </header>
+
+  <section class="blog-controls">
+    <div class="container controls-bar">
+      <div class="filter-pills" id="blogFilters">
+        <button class="pill active" data-cat="all" id="fAll">الكل</button>
+        <button class="pill" data-cat="ai_edu" id="fAi">الذكاء الاصطناعي في التعليم</button>
+        <button class="pill" data-cat="research" id="fRes">البحث العلمي</button>
+        <button class="pill" data-cat="curriculum" id="fCur">تطوير التعليم والمناهج</button>
+        <button class="pill" data-cat="training" id="fTrn">التدريب الأكاديمي</button>
+      </div>
+      <input type="search" id="blogSearch" class="search-input" placeholder="ابحث في المقالات..." />
+    </div>
+  </section>
+
+  <main class="articles-wrap">
+    <div class="container">
+      <div class="articles-list" id="articlesContainer"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <p id="footerCopy">&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.</p>
+        <p>
+          <a href="privacy.html" id="fPrivacy" style="color:#cbd5e1;text-decoration:none;margin-inline-end:14px;">سياسة الخصوصية</a>
+          <a href="terms.html" id="fTerms" style="color:#cbd5e1;text-decoration:none;margin-inline-end:14px;">الشروط والأحكام</a>
+          <a href="mailto:info@drdoaaabdelrehim.com" style="color:#fef08a;text-decoration:none;">info@drdoaaabdelrehim.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let lang = params.get("lang") || localStorage.getItem("drdoaa_lang") || "ar";
+    let activeCat = "all";
+    let query = "";
+    let ARTICLES = [];
+
+    function render() {
+      const isEn = lang === "en";
+      document.documentElement.lang = isEn ? "en" : "ar";
+      document.documentElement.dir = isEn ? "ltr" : "rtl";
+
+      document.getElementById("brandTitle").textContent = isEn ? "Dr. Doaa Abdelrehim" : "د. دعاء عبد الرحيم";
+      document.getElementById("brandSub").textContent = isEn ? "PhD. in Education" : "دكتوراه الفلسفة في التربية";
+      document.getElementById("navHome").textContent = isEn ? "Home" : "الرئيسية";
+      document.getElementById("navHome").href = isEn ? "index.html" : "index-ar.html";
+      document.getElementById("navBlog").textContent = isEn ? "Blog" : "المدونة";
+      document.getElementById("navPrivacy").textContent = isEn ? "Privacy" : "الخصوصية";
+      document.getElementById("navPrivacy").href = isEn ? "privacy.html?lang=en" : "privacy.html";
+      document.getElementById("navTerms").textContent = isEn ? "Terms" : "الشروط";
+      document.getElementById("navTerms").href = isEn ? "terms.html?lang=en" : "terms.html";
+      document.getElementById("langToggle").textContent = isEn ? "عربي" : "EN";
+
+      document.getElementById("blogEyebrow").textContent = isEn
+        ? "DAILY BILINGUAL ACADEMIC & AI EDUCATION INSIGHTS"
+        : "مقالات أكاديمية وتطبيقية يومية باللغتين العربية والإنجليزية";
+      document.getElementById("blogTitle").textContent = isEn
+        ? "Education, Scientific Research & AI Knowledge Hub"
+        : "مدونة المعرفة التربوية والذكاء الاصطناعي في التعليم";
+      document.getElementById("blogSub").textContent = isEn
+        ? "In-depth guides on curriculum innovation, academic training, scientific research methodologies, and Generative AI in education."
+        : "أبحاث وأدلة عملية متخصصة في تطوير التعليم والمناهج، البحث العلمي، التدريب الأكاديمي، وتوظيف تقنيات الذكاء الاصطناعي.";
+
+      const todayStr = new Date().toISOString().slice(0, 10);
+      const published = ARTICLES.filter((a) => !a.date || a.date <= todayStr);
+      const countCat = (c) => published.filter((a) => a.cat === c).length;
+
+      document.getElementById("fAll").textContent = isEn ? `All (${published.length})` : `الكل (${published.length})`;
+      document.getElementById("fAi").textContent = isEn ? `AI in Education (${countCat("ai_edu")})` : `الذكاء الاصطناعي في التعليم (${countCat("ai_edu")})`;
+      document.getElementById("fRes").textContent = isEn ? `Scientific Research (${countCat("research")})` : `البحث العلمي (${countCat("research")})`;
+      document.getElementById("fCur").textContent = isEn ? `Curriculum Dev (${countCat("curriculum")})` : `تطوير التعليم والمناهج (${countCat("curriculum")})`;
+      document.getElementById("fTrn").textContent = isEn ? `Academic Training (${countCat("training")})` : `التدريب الأكاديمي (${countCat("training")})`;
+      document.getElementById("blogSearch").placeholder = isEn ? "Search articles..." : "ابحث في المقالات...";
+
+      document.getElementById("footerCopy").innerHTML = isEn ? "&copy; 2026 Dr. Doaa Abdelrehim. All rights reserved." : "&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.";
+      document.getElementById("fPrivacy").textContent = isEn ? "Privacy Policy" : "سياسة الخصوصية";
+      document.getElementById("fPrivacy").href = isEn ? "privacy.html?lang=en" : "privacy.html";
+      document.getElementById("fTerms").textContent = isEn ? "Terms & Conditions" : "الشروط والأحكام";
+      document.getElementById("fTerms").href = isEn ? "terms.html?lang=en" : "terms.html";
+
+      const q = query.trim().toLowerCase();
+      const filtered = published.filter((a) => {
+        const matchCat = activeCat === "all" || a.cat === activeCat;
+        const matchQ = !q || a.title[lang].toLowerCase().includes(q) || a.body[lang].toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      const container = document.getElementById("articlesContainer");
+      if (!filtered.length) {
+        container.innerHTML = `<div class="art-card"><p>${isEn ? "No matching articles found." : "لا توجد مقالات مطابقة للبحث حالياً."}</p></div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map((a) => `
+        <article class="art-card">
+          <div class="art-meta">
+            <span class="art-tag">${a.tag[lang]}</span>
+            <span class="art-date">${a.date ? `📅 ${a.date} &nbsp;•&nbsp; ` : ""}${a.readTime[lang]}</span>
+          </div>
+          <h2 class="art-title">${a.title[lang]}</h2>
+          <div class="art-quick">${a.quickAnswer[lang]}</div>
+          <div class="art-body">${a.body[lang]}</div>
+          <div class="art-cta">
+            <span style="color:#64748b;font-size:0.9rem;font-weight:600;">${isEn ? "Author: Dr. Doaa Abdelrehim" : "إعداد: د. دعاء عبد الرحيم"}</span>
+            <a href="https://wa.me/971566744066?text=${encodeURIComponent(isEn ? 'Hello Dr. Doaa, I would like to inquire about training & educational consultation' : 'مرحباً دكتورة دعاء، أود الاستفسار عن البرامج التدريبية والاستشارات التعليمية')}" target="_blank" rel="noopener" class="btn-wa-art">
+              <i class="fab fa-whatsapp"></i> ${isEn ? "Book Consultation via WhatsApp" : "تواصل عبر الواتساب للاستشارة"}
+            </a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.getElementById("blogFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-cat]");
+      if (!btn) return;
+      activeCat = btn.getAttribute("data-cat");
+      document.querySelectorAll("#blogFilters .pill").forEach((p) => p.classList.remove("active"));
+      btn.classList.add("active");
+      render();
+    });
+
+    document.getElementById("blogSearch").addEventListener("input", (e) => {
+      query = e.target.value;
+      render();
+    });
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      lang = lang === "ar" ? "en" : "ar";
+      localStorage.setItem("drdoaa_lang", lang);
+      render();
+    });
+
+    (async function init() {
+      try {
+        const res = await fetch("data/articles.json", { cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) ARTICLES = data;
+        }
+      } catch (_) {}
+      render();
+    })();
+  </script>
+</body>
+</html>

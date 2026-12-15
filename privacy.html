@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية | Privacy Policy — د. دعاء عبد الرحيم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .legal-wrap { padding: 120px 0 70px; min-height: 78vh; background: #f8fafc; }
+    .legal-card { background: #fff; border-radius: 20px; padding: 38px; border: 1px solid #e2e8f0; box-shadow: 0 10px 30px rgba(10,37,64,0.06); max-width: 900px; margin: 0 auto; }
+    .legal-card h1 { color: var(--primary); font-size: 2rem; margin-bottom: 10px; }
+    .legal-meta { color: #64748b; font-size: 0.92rem; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+    .legal-card h2 { color: var(--primary); font-size: 1.25rem; margin: 22px 0 10px; }
+    .legal-card p, .legal-card li { color: #334155; line-height: 1.85; font-size: 1.02rem; }
+    .legal-card ul { padding-inline-start: 22px; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index-ar.html" class="brand-logo" style="text-decoration:none;">
+        <div class="logo-icon" style="position:relative;display:inline-block;"><i class="fas fa-graduation-cap"></i><i class="fas fa-star tiny-star"></i></div>
+        <div class="logo-text">
+          <span class="logo-title" id="brandTitle">د. دعاء عبد الرحيم</span>
+          <span class="logo-subtitle" id="brandSub">دكتوراه الفلسفة في التربية</span>
+        </div>
+      </a>
+      <ul class="nav-links" style="display:flex;gap:1.2rem;align-items:center;">
+        <li><a href="index-ar.html" id="navHome">الرئيسية</a></li>
+        <li><a href="blog.html" id="navBlog">المدونة</a></li>
+        <li><a href="terms.html" id="navTerms">الشروط والأحكام</a></li>
+        <li><button id="langToggle" style="background:var(--accent);color:var(--primary);border:none;padding:6px 16px;border-radius:20px;font-weight:800;cursor:pointer;">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="legal-wrap">
+    <div class="container">
+      <div class="legal-card" id="legalContent"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <p id="footerCopy">&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.</p>
+        <p><a href="mailto:info@drdoaaabdelrehim.com" style="color:#fef08a;text-decoration:none;">info@drdoaaabdelrehim.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let lang = params.get("lang") || localStorage.getItem("drdoaa_lang") || "ar";
+
+    const COPY = {
+      ar: {
+        title: "سياسة الخصوصية",
+        updated: "آخر تحديث: ديسمبر 2026 — الموقع الرسمي: drdoaaabdelrehim.com",
+        html: `
+          <p>نلتزم في الموقع الرسمي للدكتورة دعاء عبد الرحيم (<strong>drdoaaabdelrehim.com</strong>) بحماية خصوصية الزوار والمتدربين والباحثين واحترام سرية البيانات التي يتم مشاركتها معنا.</p>
+          <h2>1. البيانات التي نجمعها</h2>
+          <ul>
+            <li>بيانات التواصل التي ترسلونها طوعاً عبر البريد الإلكتروني الرسمي (<strong>info@drdoaaabdelrehim.com</strong>) أو عبر الواتساب لطلب الاستشارات الأكاديمية والتدريبية.</li>
+            <li>بيانات التصفح العامة (مثل نوع المتصفح والصفحات التي تمت زيارتها) لأغراض تحسين الأداء وتجربة القراءة.</li>
+          </ul>
+          <h2>2. كيفية استخدام البيانات</h2>
+          <ul>
+            <li>الرد على استفساراتكم الأكاديمية والتدريبية وتنسيق البرامج وورش العمل.</li>
+            <li>تطوير المحتوى التعليمي والبحثي في المدونة والموقع.</li>
+            <li>لا نقوم ببيع أو تأجير أو مشاركة بياناتكم الشخصية مع أي طرف ثالث لأغراض تسويقية.</li>
+          </ul>
+          <h2>3. ملفات تعريف الارتباط والإعلانات (Cookies &amp; AdSense)</h2>
+          <p>قد يستخدم الموقع ملفات تعريف الارتباط لتحسين تجربة التصفح وحفظ تفضيل اللغة، كما قد تستخدم خدمات الإعلانات المعتمدة مثل Google AdSense ملفات تعريف الارتباط لعرض إعلانات ملائمة وفقاً لسياسات Google.</p>
+          <h2>4. حقوقكم والتواصل معنا</h2>
+          <p>يمكنكم في أي وقت طلب الاطلاع على بياناتكم أو تعديلها أو حذفها عبر مراسلتنا على البريد الرسمي: <a href="mailto:info@drdoaaabdelrehim.com">info@drdoaaabdelrehim.com</a>.</p>
+        `
+      },
+      en: {
+        title: "Privacy Policy",
+        updated: "Last Updated: December 2026 — Official Website: drdoaaabdelrehim.com",
+        html: `
+          <p>At the official website of Dr. Doaa Abdelrehim (<strong>drdoaaabdelrehim.com</strong>), we are committed to safeguarding visitor privacy and protecting any personal information shared with us.</p>
+          <h2>1. Information We Collect</h2>
+          <ul>
+            <li>Contact details voluntarily submitted via our official email (<strong>info@drdoaaabdelrehim.com</strong>) or WhatsApp for educational consultations and training inquiries.</li>
+            <li>Standard, non-identifying analytics data (such as browser type and visited pages) to improve site performance and reading experience.</li>
+          </ul>
+          <h2>2. How We Use Information</h2>
+          <ul>
+            <li>Responding to academic, research, and training inquiries and coordinating workshops.</li>
+            <li>Improving educational content and knowledge resources published on the site.</li>
+            <li>We never sell, rent, or share your personal data with third parties for marketing purposes.</li>
+          </ul>
+          <h2>3. Cookies &amp; Advertising (Google AdSense)</h2>
+          <p>This website may use cookies to remember language preferences and enhance browsing experience. Third-party advertising partners such as Google AdSense may also use cookies to serve relevant ads in accordance with Google policies.</p>
+          <h2>4. Contact &amp; Data Rights</h2>
+          <p>You may request access, correction, or deletion of your contact information at any time via <a href="mailto:info@drdoaaabdelrehim.com">info@drdoaaabdelrehim.com</a>.</p>
+        `
+      }
+    };
+
+    function render() {
+      const isEn = lang === "en";
+      document.documentElement.lang = isEn ? "en" : "ar";
+      document.documentElement.dir = isEn ? "ltr" : "rtl";
+      document.getElementById("brandTitle").textContent = isEn ? "Dr. Doaa Abdelrehim" : "د. دعاء عبد الرحيم";
+      document.getElementById("brandSub").textContent = isEn ? "PhD. in Education" : "دكتوراه الفلسفة في التربية";
+      document.getElementById("navHome").textContent = isEn ? "Home" : "الرئيسية";
+      document.getElementById("navHome").href = isEn ? "index.html" : "index-ar.html";
+      document.getElementById("navBlog").textContent = isEn ? "Blog" : "المدونة";
+      document.getElementById("navBlog").href = isEn ? "blog.html?lang=en" : "blog.html";
+      document.getElementById("navTerms").textContent = isEn ? "Terms" : "الشروط والأحكام";
+      document.getElementById("navTerms").href = isEn ? "terms.html?lang=en" : "terms.html";
+      document.getElementById("langToggle").textContent = isEn ? "عربي" : "EN";
+      document.getElementById("footerCopy").innerHTML = isEn ? "&copy; 2026 Dr. Doaa Abdelrehim. All rights reserved." : "&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.";
+      const c = COPY[lang];
+      document.getElementById("legalContent").innerHTML = `<h1>${c.title}</h1><div class="legal-meta">${c.updated}</div>${c.html}`;
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      lang = lang === "ar" ? "en" : "ar";
+      localStorage.setItem("drdoaa_lang", lang);
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>

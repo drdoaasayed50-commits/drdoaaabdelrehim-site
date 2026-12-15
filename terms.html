@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الشروط والأحكام | Terms &amp; Conditions — د. دعاء عبد الرحيم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .legal-wrap { padding: 120px 0 70px; min-height: 78vh; background: #f8fafc; }
+    .legal-card { background: #fff; border-radius: 20px; padding: 38px; border: 1px solid #e2e8f0; box-shadow: 0 10px 30px rgba(10,37,64,0.06); max-width: 900px; margin: 0 auto; }
+    .legal-card h1 { color: var(--primary); font-size: 2rem; margin-bottom: 10px; }
+    .legal-meta { color: #64748b; font-size: 0.92rem; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+    .legal-card h2 { color: var(--primary); font-size: 1.25rem; margin: 22px 0 10px; }
+    .legal-card p, .legal-card li { color: #334155; line-height: 1.85; font-size: 1.02rem; }
+    .legal-card ul { padding-inline-start: 22px; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index-ar.html" class="brand-logo" style="text-decoration:none;">
+        <div class="logo-icon" style="position:relative;display:inline-block;"><i class="fas fa-graduation-cap"></i><i class="fas fa-star tiny-star"></i></div>
+        <div class="logo-text">
+          <span class="logo-title" id="brandTitle">د. دعاء عبد الرحيم</span>
+          <span class="logo-subtitle" id="brandSub">دكتوراه الفلسفة في التربية</span>
+        </div>
+      </a>
+      <ul class="nav-links" style="display:flex;gap:1.2rem;align-items:center;">
+        <li><a href="index-ar.html" id="navHome">الرئيسية</a></li>
+        <li><a href="blog.html" id="navBlog">المدونة</a></li>
+        <li><a href="privacy.html" id="navPrivacy">سياسة الخصوصية</a></li>
+        <li><button id="langToggle" style="background:var(--accent);color:var(--primary);border:none;padding:6px 16px;border-radius:20px;font-weight:800;cursor:pointer;">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="legal-wrap">
+    <div class="container">
+      <div class="legal-card" id="legalContent"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <p id="footerCopy">&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.</p>
+        <p><a href="mailto:info@drdoaaabdelrehim.com" style="color:#fef08a;text-decoration:none;">info@drdoaaabdelrehim.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let lang = params.get("lang") || localStorage.getItem("drdoaa_lang") || "ar";
+
+    const COPY = {
+      ar: {
+        title: "الشروط والأحكام",
+        updated: "آخر تحديث: ديسمبر 2026 — الموقع الرسمي: drdoaaabdelrehim.com",
+        html: `
+          <p>باستخدامكم للموقع الرسمي للدكتورة دعاء عبد الرحيم (<strong>drdoaaabdelrehim.com</strong>) أو الاستفادة من محتواه الأكاديمي والتدريبي، فإنكم توافقون على الالتزام بهذه الشروط والأحكام.</p>
+          <h2>1. حقوق الملكية الفكرية</h2>
+          <ul>
+            <li>جميع المقالات والأبحاث والأدلة التدريبية والحقائب المعرفية المنشورة على هذا الموقع مملوكة للدكتورة دعاء عبد الرحيم، ويُسمح بالاقتباس العلمي منها مع الإشارة الصريحة للمصدر.</li>
+            <li>يُمنع إعادة نشر المحتوى تجارياً أو نسخه بالكامل دون إذن كتابي مسبق.</li>
+          </ul>
+          <h2>2. الاستخدام الأكاديمي والتدريبي</h2>
+          <ul>
+            <li>تُقدَّم المقالات والأدلة الإرشادية لأغراض التطوير التربوي والبحثي وبناء القدرات المهنية.</li>
+            <li>يتم تنسيق التسجيل في البرامج التدريبية والاستشارات المؤسسية عبر القنوات الرسمية المعتمدة فقط.</li>
+          </ul>
+          <h2>3. حدود المسؤولية</h2>
+          <p>نسعى لتقديم محتوى علمي وتقني دقيق ومحدّث باستمرار، مع إخلاء المسؤولية عن أي استخدام غير مصرح به للأدوات أو النماذج التعليمية خارج إطارها التربوي والأخلاقي.</p>
+          <h2>4. التواصل والاستفسارات</h2>
+          <p>لأي استفسارات قانونية أو أكاديمية أو طلبات شراكة تدريبية، يُرجى مراسلتنا عبر: <a href="mailto:info@drdoaaabdelrehim.com">info@drdoaaabdelrehim.com</a>.</p>
+        `
+      },
+      en: {
+        title: "Terms & Conditions",
+        updated: "Last Updated: December 2026 — Official Website: drdoaaabdelrehim.com",
+        html: `
+          <p>By accessing and using the official website of Dr. Doaa Abdelrehim (<strong>drdoaaabdelrehim.com</strong>), you agree to comply with the following terms and conditions.</p>
+          <h2>1. Intellectual Property</h2>
+          <ul>
+            <li>All articles, research guides, training syllabi, and educational resources published on this website are the intellectual property of Dr. Doaa Abdelrehim. Academic citation is welcomed with proper attribution.</li>
+            <li>Commercial reproduction or full republication without prior written consent is prohibited.</li>
+          </ul>
+          <h2>2. Educational &amp; Training Use</h2>
+          <ul>
+            <li>Articles and guides are provided for educational development, academic research, and professional capacity building.</li>
+            <li>Enrollment in training programs and institutional consultations is coordinated strictly through official channels.</li>
+          </ul>
+          <h2>3. Limitation of Liability</h2>
+          <p>While we strive to maintain accurate, up-to-date academic and technical resources, we are not liable for misuse of AI or educational frameworks outside ethical academic standards.</p>
+          <h2>4. Contact</h2>
+          <p>For legal, academic, or training partnership inquiries, please contact <a href="mailto:info@drdoaaabdelrehim.com">info@drdoaaabdelrehim.com</a>.</p>
+        `
+      }
+    };
+
+    function render() {
+      const isEn = lang === "en";
+      document.documentElement.lang = isEn ? "en" : "ar";
+      document.documentElement.dir = isEn ? "ltr" : "rtl";
+      document.getElementById("brandTitle").textContent = isEn ? "Dr. Doaa Abdelrehim" : "د. دعاء عبد الرحيم";
+      document.getElementById("brandSub").textContent = isEn ? "PhD. in Education" : "دكتوراه الفلسفة في التربية";
+      document.getElementById("navHome").textContent = isEn ? "Home" : "الرئيسية";
+      document.getElementById("navHome").href = isEn ? "index.html" : "index-ar.html";
+      document.getElementById("navBlog").textContent = isEn ? "Blog" : "المدونة";
+      document.getElementById("navBlog").href = isEn ? "blog.html?lang=en" : "blog.html";
+      document.getElementById("navPrivacy").textContent = isEn ? "Privacy Policy" : "سياسة الخصوصية";
+      document.getElementById("navPrivacy").href = isEn ? "privacy.html?lang=en" : "privacy.html";
+      document.getElementById("langToggle").textContent = isEn ? "عربي" : "EN";
+      document.getElementById("footerCopy").innerHTML = isEn ? "&copy; 2026 Dr. Doaa Abdelrehim. All rights reserved." : "&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.";
+      const c = COPY[lang];
+      document.getElementById("legalContent").innerHTML = `<h1>${c.title}</h1><div class="legal-meta">${c.updated}</div>${c.html}`;
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      lang = lang === "ar" ? "en" : "ar";
+      localStorage.setItem("drdoaa_lang", lang);
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>

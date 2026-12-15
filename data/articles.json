@@ -1,9 +1,39 @@
 [
   {
     "cat": "ai_edu",
+    "date": "2026-12-15",
+    "readTime": {
+      "ar": "6 دقائق",
+      "en": "6 min read"
+    },
+    "tag": {
+      "ar": "الذكاء الاصطناعي في التعليم",
+      "en": "AI in Education"
+    },
+    "title": {
+      "ar": "توظيف الذكاء الاصطناعي التوليدي في تصميم المناهج الجامعية: إطار عملي للقيادات الأكاديمية",
+      "en": "Generative AI in Higher Education Curriculum Design: A Practical Framework for Academic Leaders"
+    },
+    "quickAnswer": {
+      "ar": "الخلاصة التنفيذية: يتيح الذكاء الاصطناعي التوليدي تسريع ابتكار المناهج عبر إنشاء محتوى تلقائي، وتخصيص مسارات التعلم، وتوفير تحليلات فورية، لكن تطبيقه يتطلب أهدافًا بيداغوجية واضحة، وضمانات أخلاقية، وتطوير مهارات الهيئة التدريسية. يُنصح بتنفيذ نهج مرحلي يدمج الموارد التي يولدها الذكاء مع الخبرة البشرية، مع مراقبة مستمرة للنتائج وتعديل بناءً على رؤى مستندة إلى البيانات.",
+      "en": "Quick Answer: Generative AI can accelerate curriculum innovation by automating content creation, personalizing learning pathways, and providing real‑time analytics, but its adoption requires clear pedagogical goals, ethical safeguards, and faculty development. Implement a phased rollout that blends AI‑generated resources with human expertise, continuously monitors outcomes, and iterates based on data‑driven insights."
+    },
+    "body": {
+      "ar": "<p>تواجه مؤسسات التعليم العالي ضغوطًا متزايدة لتطوير مناهج تجمع بين الحداثة والاستجابة السريعة لمتطلبات سوق العمل المتقلبة. يوفر الذكاء الاصطناعي التوليدي – الذي يشمل نماذج اللغة الكبيرة، ومولدات الصور، وأدوات توليد الشيفرات – إمكانات غير مسبوقة لإعادة تصور كيفية تصميم، بناء، وتقديم المقررات الدراسية. يقدم هذا المقال إطارًا عمليًا مبنيًا على الأدلة يمكن للقادة الأكاديميين الاعتماد عليه لتوظيف الذكاء الاصطناعي التوليدي مع الحفاظ على النزاهة الأكاديمية والصرامة البيداغوجية.</p>\n\n<h3>1. وضع الأساس البيداغوجي</h3>\n<p>قبل إدخال أي تقنية، يجب على فريق تصميم المنهج الإجابة على ثلاثة أسئلة أساسية:</p>\n<ul>\n<li>ما هي النتائج التعليمية التي نسعى لتحقيقها ولا يمكن للموارد الحالية تحقيقها بفعالية؟</li>\n<li>كيف سيعزز الذكاء الاصطناعي التوليدي عمق أو اتساع أو وصول هذه النتائج؟</li>\n<li>من هم أصحاب المصلحة المستفيدون (الطلاب، هيئة التدريس، الشركاء الصناعيون) وكيف سنقيس الفائدة؟</li>\n</ul>\n<p>توجيه الإجابات نحو مهمة المؤسسة يضمن أن التكنولوجيا تخدم البيداغوجيا وليس العكس.</p>\n\n<h3>2. ربط قدرات الذكاء الاصطناعي التوليدي بمكونات المنهج</h3>\n<p>يتفوق الذكاء الاصطناعي التوليدي في أربع وظائف رئيسية تتطابق مع مراحل تصميم المنهج:</p>\n<ul>\n<li><strong>إنشاء المحتوى:</strong> صياغة ملاحظات المحاضرات، دراسات الحالة، أسئلة التمارين، والوسائط المتعددة.</li>\n<li><strong>التخصيص:</strong> بناء مسارات تعلم متكيفة تغير الصعوبة والوتيرة بناءً على أداء الطالب في الوقت الفعلي.</li>\n<li><strong>تصميم التقييم:</strong> توليد بنوك أسئلة متنوعة، وضع معايير تقييم آلية، وتقديم تغذية راجعة فورية.</li>\n<li><strong>التحليل والرؤى:</strong> استخراج بيانات التفاعل لتحديد الفجوات المعرفية وإبلاغ تحسين المنهج.</li>\n</ul>\n<p>من خلال جرد هذه الوظائف وربطها بالنتائج المحددة في القسم الأول، يمكن لفرق التصميم تحديد الأولويات واختيار الأدوات الأنسب.</p>\n\n<h3>3. صياغة مخطط منهج مدعوم بالذكاء الاصطناعي</h3>\n<p>المخطط هو وثيقة حية تُدمج مخرجات الذكاء الاصطناعي مع مراحل التصميم التقليدية (تحليل، تصميم، تطوير، تنفيذ، تقييم – نموذج ADDIE). يُقترح سير عمل مختصر كما يلي:</p>\n<ol>\n<li><strong>التحليل:</strong> إجراء دراسة احتياجات وجمع بيانات أساسية (اتجاهات التسجيل، الفجوات الكفاءية).</li>\n<li><strong>التصميم:</strong> استخدام نموذج لغة كبير لصياغة أهداف التعلم وتحديد وحدات المقرر، ثم تحسينها بمشاركة الخبراء.</li>\n<li><strong>التطوير:</strong> توليد مسودات أولية للمحتوى (نصوص، شرائح، محاكاة) واستخدام أدوات الذكاء لإنشاء وسائط بصرية.</li>\n<li><strong>التنفيذ:</strong> تحميل المحتوى داخل نظام إدارة التعلم (LMS) المتكامل مع محركات التخصيص المدعومة بالذكاء.</li>\n<li><strong>التقييم:</strong> الاستفادة من تحليلات الذكاء لمقارنة التوقعات مع النتائج الفعلية، ثم تعديل المخطط وفقًا لذلك.</li>\n</ol>\n<p>تضمن هذه الدورة المتكررة أن مساهمات الذكاء الاصطناعي تُقَيَّم باستمرار وفقًا للمعايير البيداغوجية.</p>\n\n<h3>4. قائمة مراجعة عملية للتنفيذ</h3>\n<p>استخدم القائمة التالية لتوجيه مرحلة الإطلاق التدريجي. اعتبر كل عنصر بوابة يجب استيفاؤها قبل الانتقال إلى المرحلة التالية.</p>\n<ul>\n<li><strong>المواءمة الاستراتيجية</strong>\n    <ul>\n        <li>الحصول على موافقة عميد الكلية أو لجنة المناهج.</li>\n        <li>توثيق التوافق مع معايير الاعتماد.</li>\n    </ul>\n</li>\n<li><strong>البنية التحتية التقنية</strong>\n    <ul>\n        <li>التأكد من توافق نظام إدارة التعلم مع ملحقات أو واجهات برمجة تطبيقات الذكاء.</li>\n        <li>إنشاء آليات حماية خصوصية البيانات (GDPR، FERPA).</li>\n    </ul>\n</li>\n<li><strong>تطوير قدرات هيئة التدريس</strong>\n    <ul>\n        <li>تنظيم ورش عمل حول صياغة الأوامر (Prompt Engineering) وتخفيف التحيز.</li>\n        <li>إنشاء مركز دعم زملائي لتبادل الموارد التي يولدها الذكاء.</li>\n    </ul>\n</li>\n<li><strong>إنشاء المحتوى ومراجعته</strong>\n    <ul>\n        <li>إنتاج مسودات أولية باستخدام أدوات الذكاء المختارة.</li>\n        <li>تطبيق عملية مراجعة مزدوجة (مجهولة الهوية) للتحقق من الدقة العلمية والنبرة الأكاديمية.</li>\n    </ul>\n</li>\n<li><strong>توجيه الطلاب</strong>\n    <ul>\n        <li>تقديم وحدة قصيرة حول الاستخدام الأخلاقي للذكاء الاصطناعي والمهارات الرقمية.</li>\n        <li>جمع توقعات الطلاب من خلال استبيان ما قبل الدورة.</li>\n    </ul>\n</li>\n<li><strong>المراقبة والتقييم</strong>\n    <ul>\n        <li>تحديد مؤشرات الأداء الرئيسية (KPIs): معدلات الإكمال، توزيع الدرجات، مستويات الرضا.</li>\n        <li>جدولة مراجعات تحليلية ربع سنوية واجتماعات تعديل المنهج.</li>\n    </ul>\n</li>\n</ul>\n\n<h3>5. التقييم، الأخلاقيات، والاستدامة</h3>\n<p><strong>سلامة التقييم.</strong> يستطيع الذكاء الاصطناعي تصحيح العناصر الموضوعية تلقائيًا، لكن التقييمات النوعية (المقالات، المشاريع) لا تزال تتطلب حكمًا بشريًا. دمج جداول تقييم مولدة آليًا مع جلسات معايرة للمدرسين يضمن موثوقية النتائج.</p>\n<p><strong>الاعتبارات الأخلاقية.</strong> تحمل نماذج الذكاء التوليدي تحيزات من بيانات التدريب. يجب إجراء فحوصات تحيز على المحتوى المولد، خصوصًا عند تناول مواضيع ثقافية أو اجتماعية حساسة. كما يجب إبلاغ الطلاب بوضوح عن طبيعة المواد المولدة بالذكاء.</p>\n<p><strong>الاستدامة.</strong> اعتبر أدوات الذكاء أصولًا استراتيجية لا حلولًا مؤقتة. تفاوض على تراخيص مؤسسية، خصص ميزانية لتحديث النماذج بصورة دورية، وأدمج مسؤوليات الحوكمة المتعلقة بالذكاء داخل هيكل الإدارة الأكاديمية.</p>\n\n<h3>الأسئلة الشائعة</h3>\n<p><strong>س1: هل سيحل الذكاء الاصطناعي التوليدي محل الأساتذة؟</strong><br>\nج: لا. يعمل الذكاء كـ “شريك إبداعي” يقلل العبء الروتيني، مما يتيح للأساتذة التركيز على الإرشاد، تنمية التفكير النقدي، وإشراف البحوث.</p>\n\n<p><strong>س2: كيف نضمن أصالة المحتوى المولد؟</strong><br>\nج: استخدم أدوات كشف الانتحال التي تكتشف أنماط الصياغة الآلية، واجعل مراجعة وتخصيص المحتوى جزءًا إلزاميًا قبل النشر.</p>\n\n<p><strong>س3: ما هي الحد الأدنى من المهارات التقنية المطلوبة للبدء؟</strong><br>\nج: يكفي إتقان صياغة الأوامر الأساسية (Prompting) ومعرفة نظام إدارة التعلم الخاص بالمؤسسة لإطلاق مشروع تجريبي؛ يمكن توسيع التدريب مع توسع البرنامج.</p>",
+      "en": "<p>Higher education institutions worldwide are under pressure to produce curricula that are both cutting‑edge and responsive to rapidly changing labour market demands. Generative artificial intelligence (Gen‑AI) – exemplified by large language models, image generators, and code synthesis tools – offers unprecedented capabilities to redesign how courses are conceived, built, and delivered. This article provides an evidence‑based, step‑by‑step framework that academic leaders can use to harness Gen‑AI while preserving academic integrity and pedagogical rigor.</p>\n\n<h3>1. Establishing the Pedagogical Rationale</h3>\n<p>Before any technology is introduced, the curriculum team must answer three foundational questions:</p>\n<ul>\n<li>What learning outcomes are we trying to achieve that current resources cannot support efficiently?</li>\n<li>How will Gen‑AI enhance the depth, breadth, or accessibility of those outcomes?</li>\n<li>Which stakeholders (students, faculty, industry partners) will benefit most, and how will we measure that benefit?</li>\n</ul>\n<p>Answering these questions aligns Gen‑AI initiatives with the institution’s mission and ensures that technology serves pedagogy, not the reverse.</p>\n\n<h3>2. Mapping Gen‑AI Capabilities to Curriculum Components</h3>\n<p>Gen‑AI tools excel in four primary functions that map directly onto curriculum design:</p>\n<ul>\n<li><strong>Content Generation:</strong> Drafting lecture notes, case studies, problem sets, and multimedia explanations.</li>\n<li><strong>Personalization:</strong> Creating adaptive learning pathways that adjust difficulty and pacing based on real‑time student performance.</li>\n<li><strong>Assessment Design:</strong> Producing varied question banks, automated rubrics, and instant feedback loops.</li>\n<li><strong>Analytics & Insight:</strong> Mining interaction data to identify knowledge gaps and inform iterative curriculum improvement.</li>\n</ul>\n<p>By cataloguing which of these functions address the outcomes identified in Section 1, curriculum designers can prioritize tool selection and resource allocation.</p>\n\n<h3>3. Designing an AI‑Enhanced Curriculum Blueprint</h3>\n<p>The blueprint is a living document that integrates Gen‑AI artifacts with traditional instructional design stages (analysis, design, development, implementation, evaluation – ADDIE). Below is a concise workflow:</p>\n<ol>\n<li><strong>Analysis:</strong> Conduct a needs assessment and baseline data collection (e.g., enrollment trends, competency gaps).</li>\n<li><strong>Design:</strong> Use a large language model to draft learning objectives and outline modules, then refine with faculty expertise.</li>\n<li><strong>Development:</strong> Generate first‑draft content (readings, slides, simulations) and employ AI‑based image/video tools for visual assets.</li>\n<li><strong>Implementation:</strong> Deploy content within a learning management system (LMS) that supports AI‑driven adaptive engines.</li>\n<li><strong>Evaluation:</strong> Leverage AI analytics to compare predicted vs. actual learning gains; iterate the blueprint accordingly.</li>\n</ol>\n<p>This cyclical process ensures that AI contributions are continuously validated against pedagogical standards.</p>\n\n<h3>4. Practical Implementation Checklist</h3>\n<p>Use the checklist below to guide a phased rollout. Treat each item as a gate that must be cleared before moving to the next phase.</p>\n<ul>\n<li><strong>Strategic Alignment</strong>\n    <ul>\n        <li>Secure endorsement from the dean or curriculum committee.</li>\n        <li>Document alignment with accreditation criteria.</li>\n    </ul>\n</li>\n<li><strong>Technology Infrastructure</strong>\n    <ul>\n        <li>Confirm LMS compatibility with AI plugins or APIs.</li>\n        <li>Establish data‑privacy safeguards (GDPR, FERPA).</li>\n    </ul>\n</li>\n<li><strong>Faculty Development</strong>\n    <ul>\n        <li>Offer workshops on prompt engineering and bias mitigation.</li>\n        <li>Create a peer‑support hub for sharing AI‑generated resources.</li>\n    </ul>\n</li>\n<li><strong>Content Creation & Review</strong>\n    <ul>\n        <li>Generate draft materials using selected Gen‑AI tools.</li>\n        <li>Implement a double‑blind peer review process for factual accuracy and academic tone.</li>\n    </ul>\n</li>\n<li><strong>Student Orientation</strong>\n    <ul>\n        <li>Provide a short module on ethical AI use and digital literacy.</li>\n        <li>Gather baseline expectations through a pre‑course survey.</li>\n    </ul>\n</li>\n<li><strong>Monitoring & Evaluation</strong>\n    <ul>\n        <li>Set key performance indicators (KPIs): completion rates, grade distribution, satisfaction scores.</li>\n        <li>Schedule quarterly analytics reviews and curriculum adjustment meetings.</li>\n    </ul>\n</li>\n</ul>\n\n<h3>5. Assessment, Ethics, and Sustainability</h3>\n<p><strong>Assessment Integrity.</strong> While AI can auto‑grade objective items, subjective assessments (essays, projects) still require human judgment. Combine AI‑generated rubrics with instructor calibration sessions to maintain reliability.</p>\n<p><strong>Ethical Considerations.</strong> Gen‑AI models inherit biases from training data. Conduct bias audits on generated content, especially when dealing with culturally sensitive topics. Provide transparent disclosures to students about AI‑generated materials.</p>\n<p><strong>Sustainability.</strong> Treat AI tools as strategic assets rather than one‑off gadgets. Negotiate institutional licenses, allocate budget for ongoing model updates, and embed AI stewardship responsibilities within the department’s governance structure.</p>\n\n<h3>Frequently Asked Questions</h3>\n<p><strong>Q1: Will Gen‑AI replace faculty?</strong><br>\nA: No. AI functions as a “co‑creator” that reduces routine workload, allowing faculty to focus on mentorship, critical thinking facilitation, and research supervision.</p>\n\n<p><strong>Q2: How can we ensure the originality of AI‑generated content?</strong><br>\nA: Implement plagiarism detection tools that also flag AI‑style phrasing, and require faculty to edit and personalize all AI drafts before publication.</p>\n\n<p><strong>Q3: What is the minimum technical expertise needed to start?</strong><br>\nA: Basic prompt‑crafting skills and familiarity with the institution’s LMS are sufficient for a pilot; comprehensive training can be scaled as the program expands.</p>"
+    }
+  },
+  {
+    "cat": "ai_edu",
     "date": "2026-12-16",
-    "readTime": { "ar": "6 دقائق", "en": "6 min read" },
-    "tag": { "ar": "الذكاء الاصطناعي في التعليم", "en": "AI in Education" },
+    "readTime": {
+      "ar": "6 دقائق",
+      "en": "6 min read"
+    },
+    "tag": {
+      "ar": "الذكاء الاصطناعي في التعليم",
+      "en": "AI in Education"
+    },
     "title": {
       "ar": "إطار RTCE لتصميم الأوامر التربوية الفعالة وتطوير التعليم بالذكاء الاصطناعي",
       "en": "The RTCE Prompt Engineering Framework for Educators and Curriculum Designers"
@@ -20,8 +50,14 @@
   {
     "cat": "research",
     "date": "2026-12-15",
-    "readTime": { "ar": "6 دقائق", "en": "6 min read" },
-    "tag": { "ar": "البحث العلمي", "en": "Scientific Research" },
+    "readTime": {
+      "ar": "6 دقائق",
+      "en": "6 min read"
+    },
+    "tag": {
+      "ar": "البحث العلمي",
+      "en": "Scientific Research"
+    },
     "title": {
       "ar": "الاستخدام الأخلاقي والمنهجي للذكاء الاصطناعي في البحث العلمي ومراجعة الأدبيات",
       "en": "Ethical and Methodological Use of AI in Scientific Research and Literature Reviews"
@@ -38,8 +74,14 @@
   {
     "cat": "curriculum",
     "date": "2026-12-14",
-    "readTime": { "ar": "5 دقائق", "en": "5 min read" },
-    "tag": { "ar": "تطوير التعليم والمناهج", "en": "Curriculum Development" },
+    "readTime": {
+      "ar": "5 دقائق",
+      "en": "5 min read"
+    },
+    "tag": {
+      "ar": "تطوير التعليم والمناهج",
+      "en": "Curriculum Development"
+    },
     "title": {
       "ar": "تطوير المناهج القائمة على الكفايات ومهارات القرن الحادي والعشرين",
       "en": "Competency-Based Curriculum Design for Future-Ready Graduates"
@@ -56,8 +98,14 @@
   {
     "cat": "training",
     "date": "2026-12-13",
-    "readTime": { "ar": "5 دقائق", "en": "5 min read" },
-    "tag": { "ar": "التدريب الأكاديمي", "en": "Academic Training" },
+    "readTime": {
+      "ar": "5 دقائق",
+      "en": "5 min read"
+    },
+    "tag": {
+      "ar": "التدريب الأكاديمي",
+      "en": "Academic Training"
+    },
     "title": {
       "ar": "تصميم الحقائب التدريبية الرقمية وقياس أثر التدريب المؤسسي",
       "en": "Designing High-Impact Digital Training Kits and Measuring Training ROI"

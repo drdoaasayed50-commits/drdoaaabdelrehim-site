@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحقائب والبرامج التدريبية التخصصية | Training Programs — د. دعاء عبد الرحيم</title>
+  <meta name="description" content="تفاصيل البرامج والحقائب التدريبية التخصصية في توظيف الذكاء الاصطناعي في التعليم والبحث العلمي والقيادة الأكاديمية وإعداد المدربين — د. دعاء عبد الرحيم." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .prog-hero { background: linear-gradient(135deg, #0a2540 0%, #133b63 100%); color: #fff; padding: 120px 0 54px; text-align: center; }
+    .prog-eyebrow { display: inline-block; background: rgba(245,158,11,0.18); color: #fef08a; border: 1px solid rgba(245,158,11,0.45); padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
+    .prog-hero h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 12px; color: #fff; }
+    .prog-hero p { color: #cbd5e1; max-width: 760px; margin: 0 auto; font-size: 1.08rem; line-height: 1.75; }
+    .prog-wrap { padding: 48px 0 80px; background: #f8fafc; min-height: 60vh; }
+    .prog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 26px; }
+    .prog-card { background: #fff; border-radius: 20px; padding: 30px; border: 1px solid #e2e8f0; border-top: 4px solid var(--accent); box-shadow: 0 10px 28px rgba(10,37,64,0.05); display: flex; flex-direction: column; justify-content: space-between; scroll-margin-top: 96px; }
+    .prog-card:target { box-shadow: 0 0 0 3px rgba(245,158,11,0.45), 0 14px 32px rgba(10,37,64,0.1); }
+    .prog-back { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 24px; color: var(--primary); font-weight: 700; text-decoration: none; }
+    .prog-back:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index-ar.html" class="brand-logo" style="text-decoration:none;">
+        <div class="logo-icon" style="position:relative;display:inline-block;"><i class="fas fa-graduation-cap"></i><i class="fas fa-star tiny-star"></i></div>
+        <div class="logo-text">
+          <span class="logo-title" id="brandTitle">د. دعاء عبد الرحيم</span>
+          <span class="logo-subtitle" id="brandSub">دكتوراه الفلسفة في التربية</span>
+        </div>
+      </a>
+      <ul class="nav-links" style="display:flex;gap:1.2rem;align-items:center;">
+        <li><a href="index-ar.html" id="navHome">الرئيسية</a></li>
+        <li><a href="programs.html" class="active" id="navPrograms">البرامج التدريبية</a></li>
+        <li><a href="blog.html" id="navBlog">المدونة</a></li>
+        <li><a href="privacy.html" id="navPrivacy">الخصوصية</a></li>
+        <li><a href="terms.html" id="navTerms">الشروط</a></li>
+        <li><button id="langToggle" style="background:var(--accent);color:var(--primary);border:none;padding:6px 16px;border-radius:20px;font-weight:800;cursor:pointer;">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="prog-hero">
+    <div class="container">
+      <span class="prog-eyebrow" id="progEyebrow">برامج التطوير المهني والأكاديمي</span>
+      <h1 id="progTitle">تفاصيل الحقائب التدريبية التخصصية</h1>
+      <p id="progSub">حقائب وبرامج تدريبية متقدمة مصممة وفق أحدث المعايير الدولية والاتجاهات الحديثة في تكنولوجيا التعليم والذكاء الاصطناعي، موجهة للجامعات، المدارس، والمؤسسات الأكاديمية.</p>
+    </div>
+  </header>
+
+  <main class="prog-wrap">
+    <div class="container">
+      <a href="index-ar.html#packages" id="backLink" class="prog-back"><i class="fas fa-arrow-right"></i> <span>العودة إلى الرئيسية</span></a>
+      <div class="prog-grid" id="programsContainer"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+        <p id="footerCopy">&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.</p>
+        <p>
+          <a href="privacy.html" id="fPrivacy" style="color:#cbd5e1;text-decoration:none;margin-inline-end:14px;">سياسة الخصوصية</a>
+          <a href="terms.html" id="fTerms" style="color:#cbd5e1;text-decoration:none;margin-inline-end:14px;">الشروط والأحكام</a>
+          <a href="mailto:info@drdoaaabdelrehim.com" style="color:#fef08a;text-decoration:none;">info@drdoaaabdelrehim.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PROGRAMS = [
+      {
+        id: "course-EDU-AI-101",
+        code: "EDU-AI-101",
+        catIcon: "fa-chalkboard-user",
+        mainIcon: "fa-chalkboard-teacher",
+        cat_ar: "التعليم والمناهج",
+        cat_en: "Education & Curricula",
+        title_ar: "توظيف الذكاء الاصطناعي التوليدي في التدريس وتصميم المناهج والتقويم التربوي",
+        title_en: "Generative AI in Teaching, Curriculum Design & Assessment",
+        brief_ar: "برنامج تطبيقي مكثف يُمكّن التربويين من الاستثمار الاحترافي لتقنيات الذكاء الاصطناعي والنماذج اللغوية في إعداد المحاضرات، وتصميم بنوك الأسئلة وسلالم التقدير ومكافحة الانتحال.",
+        brief_en: "An intensive hands-on program empowering educators to leverage Generative AI and LLMs in interactive lesson design, Bloom-based question banks, and academic integrity.",
+        points_ar: [
+          "20 ساعة تدريبية (4 أيام) • ورش معملية 100%",
+          "هندسة الأوامر التربوية (RTCE) وتصميم الوكلاء والمساعدين",
+          "إنتاج العروض التفاعلية (Gamma) وبنوك الأسئلة وفق بلوم"
+        ],
+        points_en: [
+          "20 Training Hours (4 Days) • 100% Practical Labs",
+          "Prompt Engineering (RTCE) & Custom Course GPTs",
+          "Automated Slide Decks (Gamma) & Bloom Rubrics"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20توظيف%20الذكاء%20الاصطناعي%20التوليدي%20في%20التعليم%20(EDU-AI-101)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20Generative%20AI%20in%20Education%20(EDU-AI-101)",
+        syllabus: true
+      },
+      {
+        id: "course-RES-AI-102",
+        code: "RES-AI-102",
+        catIcon: "fa-flask-vial",
+        mainIcon: "fa-microscope",
+        cat_ar: "البحث العلمي",
+        cat_en: "Scientific Research",
+        title_ar: "الذكاء الاصطناعي في البحث العلمي والنشر الأكاديمي المحكم",
+        title_en: "AI in Scientific Research & Indexed Publishing",
+        brief_ar: "معسكر عملي يزود الباحثين بأحدث أدوات الذكاء الاصطناعي لتسريع مراجعة الأدبيات السابقة، استخلاص الفجوات البحثية، وتحليل البيانات وصياغة المسودات وفق معايير Scopus و WoS.",
+        brief_en: "A practical bootcamp equipping researchers with cutting-edge AI tools to accelerate literature reviews, analyze data, and prepare papers for Scopus & WoS journals.",
+        points_ar: [
+          "15 ساعة تدريبية (3 أيام) • موجه للباحثين والدراسات العليا",
+          "المسح المكتبي الذكي واستخلاص الفجوات بـ Perplexity & Consensus",
+          "تحليل البيانات البحثية وتدقيق المسودات بمعايير APA 7"
+        ],
+        points_en: [
+          "15 Training Hours (3 Days) • For Researchers & Faculty",
+          "Systematic Literature Reviews (Perplexity & Consensus)",
+          "Data Analysis & APA 7 Citation Compliance"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20الذكاء%20الاصطناعي%20في%20البحث%20العلمي%20والنشر%20الأكاديمي%20(RES-AI-102)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20AI%20in%20Scientific%20Research%20(RES-AI-102)",
+        syllabus: false
+      },
+      {
+        id: "course-PROMPT-AI-103",
+        code: "PROMPT-AI-103",
+        catIcon: "fa-terminal",
+        mainIcon: "fa-robot",
+        cat_ar: "الإنتاجية والوكلاء",
+        cat_en: "Productivity & Agents",
+        title_ar: "إتقان هندسة الأوامر وبناء الوكلاء الأذكياء (Prompt Engineering & Custom GPTs)",
+        title_en: "Prompt Engineering Mastery & Custom AI Agents",
+        brief_ar: "تعلم أسرار هندسة الأوامر المتقدمة وكيفية بناء وتدريب وكلاء ومساعدين أذكياء مخصصين No-Code لأتمتة مهامك اليومية، تلخيص الملفات، وتحويل أفكارك لأنظمة عمل ذكية.",
+        brief_en: "Master advanced prompt techniques and build specialized, no-code Custom GPTs and AI Assistants trained on your own data to automate daily workflows.",
+        points_ar: [
+          "12 ساعة تدريبية (يومان) • تدريب عملي No-Code 100%",
+          "أطر صياغة البرومبت الاحترافي وتجنب هلوسة النماذج",
+          "بناء مساعدين مدربين على ملفاتك ومستنداتك الخاصة"
+        ],
+        points_en: [
+          "12 Training Hours (2 Days) • 100% No-Code Training",
+          "Few-Shot, Chain-of-Thought & Persona Prompting",
+          "Building & Deploying Custom Assistants on Proprietary Data"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20هندسة%20الأوامر%20الاحترافية%20وبناء%20الوكلاء%20(PROMPT-AI-103)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20Prompt%20Engineering%20%26%20AI%20Agents%20(PROMPT-AI-103)",
+        syllabus: false
+      },
+      {
+        id: "course-MEDIA-AI-104",
+        code: "MEDIA-AI-104",
+        catIcon: "fa-photo-film",
+        mainIcon: "fa-video",
+        cat_ar: "صناعة المحتوى",
+        cat_en: "Content & Media",
+        title_ar: "إنتاج الوسائط المتعددة والمحتوى الرقمي التعليمي بالذكاء الاصطناعي",
+        title_en: "AI Multimedia & Digital Educational Content Creation",
+        brief_ar: "استوديو تطبيقي لإنتاج الصور الجرافيكية الاحترافية، وتوليد مقاطع الفيديو الذكية بـ AI Avatars ناطقة، والاستنساخ الصوتي، وتحويل المذكرات لعروض مرئية فائقة الجاذبية.",
+        brief_en: "A hands-on studio to produce studio-grade graphics, AI Avatar talking video lessons, voice cloning, and interactive visual explainers.",
+        points_ar: [
+          "16 ساعة تدريبية (3 أيام) • لصناع المحتوى والمعلمين",
+          "توليد الصور والإنفوجرافيك التعليمي عالي الدقة",
+          "صناعة فيديوهات بمتحدث رقمي (HeyGen) واستنساخ صوتي"
+        ],
+        points_en: [
+          "16 Training Hours (3 Days) • For Educators & Creators",
+          "High-Resolution Visual Assets & Infographics",
+          "Speaking AI Avatars (HeyGen) & Studio Voice Dubbing"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20صناعة%20المحتوى%20التفاعلي%20والميديا%20بالذكاء%20الاصطناعي%20(MEDIA-AI-104)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20Interactive%20Educational%20Media%20with%20AI%20(MEDIA-AI-104)",
+        syllabus: false
+      },
+      {
+        id: "course-LEAD-AI-105",
+        code: "LEAD-AI-105",
+        catIcon: "fa-chess-queen",
+        mainIcon: "fa-chart-line",
+        cat_ar: "القيادة المؤسسية",
+        cat_en: "Leadership",
+        title_ar: "الذكاء الاصطناعي للقيادات الأكاديمية والمؤسسية وإدارة التغيير الرقمي",
+        title_en: "AI for Academic & Institutional Leadership",
+        brief_ar: "برنامج استراتيجي يسلح القادة بالرؤية لكيفية صياغة سياسات تبني الذكاء الاصطناعي، وحوكمة البيانات، واتخاذ القرارات المبنية على تحليلات الأداء، وإدارة التغيير المؤسسي.",
+        brief_en: "A strategic roadmap empowering leaders to govern AI adoption, build data-driven decision frameworks, streamline operations, and lead digital transition.",
+        points_ar: [
+          "15 ساعة تدريبية (3 أيام) • لعمداء الكليات ومديري المدارس",
+          "صياغة سياسات الحوكمة وضوابط الخصوصية والأمان",
+          "تحليل مؤشرات الأداء (KPIs) وأتمتة العمليات التعليمية"
+        ],
+        points_en: [
+          "15 Training Hours (3 Days) • For Deans & Executives",
+          "Institutional AI Strategy, Governance & Data Privacy",
+          "Automated KPI Dashboards & Educational ROI Optimization"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20القيادة%20الأكاديمية%20وحوكمة%20الذكاء%20الاصطناعي%20(LEAD-AI-105)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20Academic%20Leadership%20%26%20AI%20Governance%20(LEAD-AI-105)",
+        syllabus: false
+      },
+      {
+        id: "course-TOT-AI-106",
+        code: "TOT-AI-106",
+        catIcon: "fa-graduation-cap",
+        mainIcon: "fa-user-tie",
+        cat_ar: "إعداد المدربين",
+        cat_en: "Trainer Preparation",
+        title_ar: "إعداد وتدريب المدرب المحترف في عصر الذكاء الاصطناعي (AI Trainer TOT)",
+        title_en: "Professional AI Trainer Preparation (AI Trainer TOT)",
+        brief_ar: "دبلوم عملي متقدم لصناعة مدرب المستقبل: كيف تصمم وتقدم برامج تدريبية مدعومة بالذكاء الاصطناعي، وبناء الحقائب الرقمية من الصفر، وإدارة الورش التفاعلية باحترافية.",
+        brief_en: "An advanced masterclass preparing the modern trainer to build digital course packages with AI, run engaging live virtual labs, and market training programs.",
+        points_ar: [
+          "25 ساعة تدريبية (5 أيام) • للمدربين والمحاضرين",
+          "هندسة الحقائب التدريبية الرقمية المتكاملة بالـ AI",
+          "إدارة بيئات التدريب الافتراضية وبناء الهوية المهنية للمدرب"
+        ],
+        points_en: [
+          "25 Training Hours (5 Days) • For Professional Trainers",
+          "AI-Assisted Training Kit Engineering & Dynamic Slides",
+          "Virtual Lab Facilitation & Trainer Personal Branding"
+        ],
+        wa_ar: "https://wa.me/971566744066?text=مرحباً%20دكتورة%20دعاء،%20أود%20معرفة%20المزيد%20عن%20برنامج:%20تدريب%20المدربين%20الرقمي%20(TOT-AI-106)",
+        wa_en: "https://wa.me/971566744066?text=Hello%20Dr.%20Doaa,%20I%20would%20like%20to%20learn%20more%20about%20the%20course:%20AI%20Trainer%20TOT%20(TOT-AI-106)",
+        syllabus: false
+      }
+    ];
+
+    const params = new URLSearchParams(location.search);
+    let lang = params.get("lang") || localStorage.getItem("drdoaa_lang") || "ar";
+
+    function render() {
+      const isEn = lang === "en";
+      document.documentElement.lang = isEn ? "en" : "ar";
+      document.documentElement.dir = isEn ? "ltr" : "rtl";
+
+      document.getElementById("brandTitle").textContent = isEn ? "Dr. Doaa Abdelrehim" : "د. دعاء عبد الرحيم";
+      document.getElementById("brandSub").textContent = isEn ? "PhD. in Education" : "دكتوراه الفلسفة في التربية";
+      document.getElementById("navHome").textContent = isEn ? "Home" : "الرئيسية";
+      document.getElementById("navHome").href = isEn ? "index.html" : "index-ar.html";
+      document.getElementById("navPrograms").textContent = isEn ? "Training Programs" : "البرامج التدريبية";
+      document.getElementById("navBlog").textContent = isEn ? "Blog" : "المدونة";
+      document.getElementById("navBlog").href = isEn ? "blog.html?lang=en" : "blog.html";
+      document.getElementById("navPrivacy").textContent = isEn ? "Privacy" : "الخصوصية";
+      document.getElementById("navPrivacy").href = isEn ? "privacy.html?lang=en" : "privacy.html";
+      document.getElementById("navTerms").textContent = isEn ? "Terms" : "الشروط";
+      document.getElementById("navTerms").href = isEn ? "terms.html?lang=en" : "terms.html";
+      document.getElementById("langToggle").textContent = isEn ? "عربي" : "EN";
+
+      document.getElementById("progEyebrow").textContent = isEn
+        ? "PROFESSIONAL & ACADEMIC DEVELOPMENT PROGRAMS"
+        : "برامج التطوير المهني والأكاديمي";
+      document.getElementById("progTitle").textContent = isEn
+        ? "Specialized Training Programs"
+        : "تفاصيل الحقائب التدريبية التخصصية";
+      document.getElementById("progSub").textContent = isEn
+        ? "Advanced training packages designed according to international standards and modern trends in educational technology and artificial intelligence, tailored for universities, schools, and academic institutions."
+        : "حقائب وبرامج تدريبية متقدمة مصممة وفق أحدث المعايير الدولية والاتجاهات الحديثة في تكنولوجيا التعليم والذكاء الاصطناعي، موجهة للجامعات، المدارس، والمؤسسات الأكاديمية.";
+
+      const backLink = document.getElementById("backLink");
+      backLink.href = isEn ? "index.html#packages" : "index-ar.html#packages";
+      backLink.innerHTML = isEn
+        ? '<i class="fas fa-arrow-left"></i> <span>Back to Home</span>'
+        : '<i class="fas fa-arrow-right"></i> <span>العودة إلى الرئيسية</span>';
+
+      document.getElementById("footerCopy").innerHTML = isEn
+        ? "&copy; 2026 Dr. Doaa Abdelrehim. All Rights Reserved."
+        : "&copy; 2026 د. دعاء عبد الرحيم. جميع الحقوق محفوظة.";
+      document.getElementById("fPrivacy").textContent = isEn ? "Privacy Policy" : "سياسة الخصوصية";
+      document.getElementById("fPrivacy").href = isEn ? "privacy.html?lang=en" : "privacy.html";
+      document.getElementById("fTerms").textContent = isEn ? "Terms & Conditions" : "الشروط والأحكام";
+      document.getElementById("fTerms").href = isEn ? "terms.html?lang=en" : "terms.html";
+
+      const container = document.getElementById("programsContainer");
+      container.innerHTML = PROGRAMS.map(p => {
+        const cat = isEn ? p.cat_en : p.cat_ar;
+        const title = isEn ? p.title_en : p.title_ar;
+        const brief = isEn ? p.brief_en : p.brief_ar;
+        const points = isEn ? p.points_en : p.points_ar;
+        const wa = isEn ? p.wa_en : p.wa_ar;
+        const btnText = isEn ? "Learn More" : "معرفة المزيد";
+        const syllabusHtml = p.syllabus
+          ? `<a href="syllabus-ai-education.html" target="_blank" style="text-align:center; font-size:0.85rem; color:var(--primary); font-weight:700; text-decoration:underline;">${isEn ? "View Syllabus (Brochure)" : "مطالعة بروشور الحقيبة (Syllabus)"}</a>`
+          : "";
+        return `
+          <article class="prog-card" id="${p.id}">
+            <div>
+              <div class="portfolio-course-header">
+                <span class="portfolio-course-cat"><i class="fas ${p.catIcon}"></i> ${cat}</span>
+                <span class="portfolio-course-code">${p.code}</span>
+              </div>
+              <div class="portfolio-course-icon"><i class="fas ${p.mainIcon}"></i></div>
+              <h2 class="portfolio-course-title">${title}</h2>
+              <p class="portfolio-course-brief">${brief}</p>
+              <ul class="portfolio-course-points">
+                ${points.map(pt => `<li><i class="fas fa-check-circle"></i> <span>${pt}</span></li>`).join("")}
+              </ul>
+            </div>
+            <div class="portfolio-course-footer">
+              <a href="${wa}" target="_blank" rel="noopener" class="btn-enroll-portfolio">
+                <i class="fas fa-info-circle"></i> ${btnText}
+              </a>
+              ${syllabusHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      if (location.hash) {
+        const target = document.querySelector(location.hash);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    document.getElementById("langToggle").onclick = () => {
+      lang = lang === "en" ? "ar" : "en";
+      localStorage.setItem("drdoaa_lang", lang);
+      render();
+    };
+
+    render();
+  </script>
+</body>
+</html>

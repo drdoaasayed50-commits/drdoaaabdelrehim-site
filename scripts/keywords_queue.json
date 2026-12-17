@@ -1,10 +1,5 @@
 [
   {
-    "cat": "curriculum",
-    "keywordEn": "competency based curriculum development for future skills",
-    "keywordAr": "تطوير المناهج القائمة على الكفايات ومهارات المستقبل"
-  },
-  {
     "cat": "training",
     "keywordEn": "designing interactive faculty training workshops using digital tools",
     "keywordAr": "تصميم حقائب وورش تدريب أعضاء هيئة التدريس بالأدوات الرقمية"
@@ -58,5 +53,10 @@
     "cat": "research",
     "keywordEn": "ethical use of ai tools in academic research and literature review",
     "keywordAr": "الاستخدام الأخلاقي لأدوات الذكاء الاصطناعي في البحث العلمي ومراجعة الأدبيات"
+  },
+  {
+    "cat": "curriculum",
+    "keywordEn": "competency based curriculum development for future skills",
+    "keywordAr": "تطوير المناهج القائمة على الكفايات ومهارات المستقبل"
   }
 ]

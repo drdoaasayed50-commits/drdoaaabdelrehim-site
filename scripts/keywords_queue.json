@@ -1,10 +1,5 @@
 [
   {
-    "cat": "ai_edu",
-    "keywordEn": "ai powered formative assessment and rubrics in classrooms",
-    "keywordAr": "التقويم التكويني وسلالم التقدير باستخدام الذكاء الاصطناعي"
-  },
-  {
     "cat": "research",
     "keywordEn": "data analysis and qualitative coding with ai for researchers",
     "keywordAr": "تحليل البيانات النوعية والكمية بالذكاء الاصطناعي للباحثين"
@@ -58,5 +53,10 @@
     "cat": "training",
     "keywordEn": "designing interactive faculty training workshops using digital tools",
     "keywordAr": "تصميم حقائب وورش تدريب أعضاء هيئة التدريس بالأدوات الرقمية"
+  },
+  {
+    "cat": "ai_edu",
+    "keywordEn": "ai powered formative assessment and rubrics in classrooms",
+    "keywordAr": "التقويم التكويني وسلالم التقدير باستخدام الذكاء الاصطناعي"
   }
 ]

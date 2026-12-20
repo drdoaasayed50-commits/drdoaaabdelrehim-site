@@ -1,10 +1,5 @@
 [
   {
-    "cat": "research",
-    "keywordEn": "data analysis and qualitative coding with ai for researchers",
-    "keywordAr": "تحليل البيانات النوعية والكمية بالذكاء الاصطناعي للباحثين"
-  },
-  {
     "cat": "curriculum",
     "keywordEn": "microlearning strategies and digital instructional design",
     "keywordAr": "استراتيجيات التعلم المصغر والتصميم التعليمي الرقمي"
@@ -58,5 +53,10 @@
     "cat": "ai_edu",
     "keywordEn": "ai powered formative assessment and rubrics in classrooms",
     "keywordAr": "التقويم التكويني وسلالم التقدير باستخدام الذكاء الاصطناعي"
+  },
+  {
+    "cat": "research",
+    "keywordEn": "data analysis and qualitative coding with ai for researchers",
+    "keywordAr": "تحليل البيانات النوعية والكمية بالذكاء الاصطناعي للباحثين"
   }
 ]

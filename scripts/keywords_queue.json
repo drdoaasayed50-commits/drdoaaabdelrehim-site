@@ -1,10 +1,5 @@
 [
   {
-    "cat": "curriculum",
-    "keywordEn": "microlearning strategies and digital instructional design",
-    "keywordAr": "استراتيجيات التعلم المصغر والتصميم التعليمي الرقمي"
-  },
-  {
     "cat": "training",
     "keywordEn": "measuring training roi and kirkpatrick evaluation model",
     "keywordAr": "قياس أثر التدريب ونموذج كيركباتريك في المؤسسات التعليمية"
@@ -58,5 +53,10 @@
     "cat": "research",
     "keywordEn": "data analysis and qualitative coding with ai for researchers",
     "keywordAr": "تحليل البيانات النوعية والكمية بالذكاء الاصطناعي للباحثين"
+  },
+  {
+    "cat": "curriculum",
+    "keywordEn": "microlearning strategies and digital instructional design",
+    "keywordAr": "استراتيجيات التعلم المصغر والتصميم التعليمي الرقمي"
   }
 ]

@@ -163,6 +163,7 @@
 
       container.innerHTML = filtered.map((a) => `
         <article class="art-card">
+          <img src="${a.image || 'cover.jpg'}" alt="${(a.imageAlt || ('Dr. Doaa Abdelrehim (drdoaaabdelrehim.com) — ' + (a.title[lang] || ''))).replace(/"/g, '&quot;')}" title="Dr. Doaa Abdelrehim (drdoaaabdelrehim.com)" style="width:100%;height:240px;object-fit:cover;border-radius:12px;margin-bottom:16px;display:block;" loading="lazy" />
           <div class="art-meta">
             <span class="art-tag">${a.tag[lang]}</span>
             <span class="art-date">${a.date ? `📅 ${a.date} &nbsp;•&nbsp; ` : ""}${a.readTime[lang]}</span>

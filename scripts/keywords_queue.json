@@ -1,10 +1,5 @@
 [
   {
-    "cat": "training",
-    "keywordEn": "measuring training roi and kirkpatrick evaluation model",
-    "keywordAr": "قياس أثر التدريب ونموذج كيركباتريك في المؤسسات التعليمية"
-  },
-  {
     "cat": "ai_edu",
     "keywordEn": "prompt engineering frameworks rtce for educators and teachers",
     "keywordAr": "هندسة الأوامر التربوية للمعلمين وأعضاء هيئة التدريس"
@@ -58,5 +53,10 @@
     "cat": "curriculum",
     "keywordEn": "microlearning strategies and digital instructional design",
     "keywordAr": "استراتيجيات التعلم المصغر والتصميم التعليمي الرقمي"
+  },
+  {
+    "cat": "training",
+    "keywordEn": "measuring training roi and kirkpatrick evaluation model",
+    "keywordAr": "قياس أثر التدريب ونموذج كيركباتريك في المؤسسات التعليمية"
   }
 ]

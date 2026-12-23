@@ -1,10 +1,5 @@
 [
   {
-    "cat": "ai_edu",
-    "keywordEn": "prompt engineering frameworks rtce for educators and teachers",
-    "keywordAr": "هندسة الأوامر التربوية للمعلمين وأعضاء هيئة التدريس"
-  },
-  {
     "cat": "research",
     "keywordEn": "scopus and web of science academic publishing strategies",
     "keywordAr": "استراتيجيات النشر العلمي في مجلات سكوبس وكلاريفيت"
@@ -58,5 +53,10 @@
     "cat": "training",
     "keywordEn": "measuring training roi and kirkpatrick evaluation model",
     "keywordAr": "قياس أثر التدريب ونموذج كيركباتريك في المؤسسات التعليمية"
+  },
+  {
+    "cat": "ai_edu",
+    "keywordEn": "prompt engineering frameworks rtce for educators and teachers",
+    "keywordAr": "هندسة الأوامر التربوية للمعلمين وأعضاء هيئة التدريس"
   }
 ]

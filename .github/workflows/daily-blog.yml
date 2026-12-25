@@ -29,5 +29,5 @@ jobs:
         run: |
           git config user.name "DrDoaa Auto-Publisher"
           git config user.email "info@drdoaaabdelrehim.com"
-          git add data/articles.json scripts/keywords_queue.json sitemap.xml
+          git add data/articles.json scripts/keywords_queue.json sitemap.xml images/
           git diff --cached --quiet || (git commit -m "chore: publish daily educational & AI article" && git push)

@@ -47,7 +47,11 @@ def extract_tag(text: str, tag: str, fallback: str = "") -> str:
     m = re.search(rf"\[{tag}\]([\s\S]*?)\[/{tag}\]", text, re.IGNORECASE)
     if m:
         return m.group(1).strip()
-    m_open = re.search(rf"\[{tag}\]([\s\S]*)", text, re.IGNORECASE)
+    m_open = re.search(
+        rf"\[{tag}\]([\s\S]*?)(?=\[(?:TITLE|QUICK|BODY)_(?:EN|AR)\]|$)",
+        text,
+        re.IGNORECASE,
+    )
     if m_open:
         return m_open.group(1).strip()
     if fallback:

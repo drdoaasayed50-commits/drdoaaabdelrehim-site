@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
   <style>
-    .blog-hero { background: linear-gradient(135deg, #0a2540 0%, #133b63 100%); color: #fff; padding: 120px 0 54px; text-align: center; }
+    .blog-hero { background: linear-gradient(135deg, #0a2540 0%, #133b63 100%); color: #fff; padding: 150px 0 60px; text-align: center; }
     .blog-eyebrow { display: inline-block; background: rgba(245,158,11,0.18); color: #fef08a; border: 1px solid rgba(245,158,11,0.45); padding: 6px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
     .blog-hero h1 { font-size: 2.3rem; font-weight: 800; margin-bottom: 12px; color: #fff; }
     .blog-hero p { color: #cbd5e1; max-width: 720px; margin: 0 auto; font-size: 1.08rem; line-height: 1.75; }
@@ -161,9 +161,14 @@
         return;
       }
 
-      container.innerHTML = filtered.map((a) => `
+      container.innerHTML = filtered.map((a) => {
+        const altRaw = typeof a.imageAlt === "string"
+          ? a.imageAlt
+          : (a.imageAlt && (a.imageAlt[lang] || a.imageAlt.en)) || ("Dr. Doaa Abdelrehim (drdoaaabdelrehim.com) — " + (a.title[lang] || ""));
+        const altSafe = String(altRaw).replace(/"/g, "&quot;");
+        return `
         <article class="art-card">
-          <img src="${a.image || 'cover.jpg'}" alt="${(a.imageAlt || ('Dr. Doaa Abdelrehim (drdoaaabdelrehim.com) — ' + (a.title[lang] || ''))).replace(/"/g, '&quot;')}" title="Dr. Doaa Abdelrehim (drdoaaabdelrehim.com)" style="width:100%;height:240px;object-fit:cover;border-radius:12px;margin-bottom:16px;display:block;" loading="lazy" />
+          <img src="${a.image || 'cover.jpg'}" alt="${altSafe}" title="Dr. Doaa Abdelrehim (drdoaaabdelrehim.com)" style="width:100%;height:240px;object-fit:cover;border-radius:12px;margin-bottom:16px;display:block;" loading="lazy" />
           <div class="art-meta">
             <span class="art-tag">${a.tag[lang]}</span>
             <span class="art-date">${a.date ? `📅 ${a.date} &nbsp;•&nbsp; ` : ""}${a.readTime[lang]}</span>
@@ -175,7 +180,8 @@
             <span style="color:#64748b;font-size:0.9rem;font-weight:600;">${isEn ? "Author: Dr. Doaa Abdelrehim" : "إعداد: د. دعاء عبد الرحيم"}</span>
           </div>
         </article>
-      `).join("");
+      `;
+      }).join("");
     }
 
     document.getElementById("blogFilters").addEventListener("click", (e) => {

@@ -147,10 +147,7 @@ def generate_article(topic: dict) -> dict:
             "en": extract_tag(raw, "BODY_EN", raw),
         },
         "image": image_rel,
-        "imageAlt": {
-            "ar": title_ar,
-            "en": title_en,
-        },
+        "imageAlt": f"Dr. Doaa Abdelrehim (drdoaaabdelrehim.com) — {title_en}",
     }
 
 

@@ -1,10 +1,5 @@
 [
   {
-    "cat": "curriculum",
-    "keywordEn": "active learning and flipped classroom models in universities",
-    "keywordAr": "التعلم النشط واستراتيجية الصف المقلوب في التعليم الجامعي"
-  },
-  {
     "cat": "training",
     "keywordEn": "building digital trainer competencies tot in the ai era",
     "keywordAr": "بناء كفايات المدرب الرقمي المعتمد في عصر الذكاء الاصطناعي"
@@ -58,5 +53,10 @@
     "cat": "research",
     "keywordEn": "scopus and web of science academic publishing strategies",
     "keywordAr": "استراتيجيات النشر العلمي في مجلات سكوبس وكلاريفيت"
+  },
+  {
+    "cat": "curriculum",
+    "keywordEn": "active learning and flipped classroom models in universities",
+    "keywordAr": "التعلم النشط واستراتيجية الصف المقلوب في التعليم الجامعي"
   }
 ]

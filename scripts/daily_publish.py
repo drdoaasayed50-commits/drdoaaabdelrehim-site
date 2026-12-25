@@ -6,6 +6,7 @@ Uses free Groq API (openai/gpt-oss-120b) with Pollinations fallback.
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ARTICLES_PATH = ROOT / "data" / "articles.json"
 QUEUE_PATH = ROOT / "scripts" / "keywords_queue.json"
 SITEMAP_PATH = ROOT / "sitemap.xml"
+IMAGES_DIR = ROOT / "images"
 
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 
@@ -79,6 +81,42 @@ def call_openai_api(url: str, model: str, prompt: str, token: str = "") -> str:
     return data["choices"][0]["message"]["content"]
 
 
+def generate_article_image(title_en: str, cat: str, date_str: str) -> str:
+    IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+    slug = re.sub(r"[^a-z0-9]+", "-", title_en.lower()).strip("-")[:45]
+    filename = f"drdoaaabdelrehim-com-{date_str}-{slug}.jpg"
+    out_path = IMAGES_DIR / filename
+
+    theme_hints = {
+        "ai_edu": "futuristic holographic AI neural nodes, glowing smart tablet, classroom innovation",
+        "research": "academic journal papers, peer review network, magnifying glass, data charts, library",
+        "curriculum": "interactive modular curriculum blocks, university lecture hall, digital learning flow",
+        "training": "faculty workshop collaboration, presentation screen, skill badges, mentorship",
+    }
+    hint = theme_hints.get(cat, theme_hints["ai_edu"])
+    prompt = (
+        f"clean 3d isometric editorial illustration representing '{title_en}', {hint}, "
+        "deep navy blue background with warm gold and cyan glowing accents, ultra-clean minimalist academic tech aesthetic, no text, no letters, no watermark"
+    )
+    seed = int(date_str.replace("-", ""))
+    url = f"https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt)}?width=1200&height=630&nologo=true&seed={seed}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "DrDoaaAutoPublisher/1.0"})
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            img_bytes = resp.read()
+        if len(img_bytes) > 5000:
+            out_path.write_bytes(img_bytes)
+            return f"images/{filename}"
+    except Exception as e:
+        print("Image generation fallback:", e)
+
+    existing = sorted(p.name for p in IMAGES_DIR.glob("drdoaaabdelrehim-com-*.jpg"))
+    if existing:
+        idx = seed % len(existing)
+        return f"images/{existing[idx]}"
+    return "cover.jpg"
+
+
 def generate_article(topic: dict) -> dict:
     prompt = build_prompt(topic)
     if GROQ_API_KEY:
@@ -88,14 +126,17 @@ def generate_article(topic: dict) -> dict:
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     cat = topic["cat"]
+    title_en = extract_tag(raw, "TITLE_EN", topic["keywordEn"])
+    title_ar = extract_tag(raw, "TITLE_AR", topic["keywordAr"])
+    image_rel = generate_article_image(title_en, cat, today)
     return {
         "cat": cat,
         "date": today,
         "readTime": {"ar": "6 دقائق", "en": "6 min read"},
         "tag": CAT_LABELS.get(cat, CAT_LABELS["ai_edu"]),
         "title": {
-            "ar": extract_tag(raw, "TITLE_AR", topic["keywordAr"]),
-            "en": extract_tag(raw, "TITLE_EN", topic["keywordEn"]),
+            "ar": title_ar,
+            "en": title_en,
         },
         "quickAnswer": {
             "ar": extract_tag(raw, "QUICK_AR", topic["keywordAr"]),
@@ -104,6 +145,11 @@ def generate_article(topic: dict) -> dict:
         "body": {
             "ar": extract_tag(raw, "BODY_AR", raw),
             "en": extract_tag(raw, "BODY_EN", raw),
+        },
+        "image": image_rel,
+        "imageAlt": {
+            "ar": title_ar,
+            "en": title_en,
         },
     }
 

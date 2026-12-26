@@ -1,10 +1,5 @@
 [
   {
-    "cat": "training",
-    "keywordEn": "building digital trainer competencies tot in the ai era",
-    "keywordAr": "بناء كفايات المدرب الرقمي المعتمد في عصر الذكاء الاصطناعي"
-  },
-  {
     "cat": "ai_edu",
     "keywordEn": "generative ai in higher education curriculum design",
     "keywordAr": "توظيف الذكاء الاصطناعي التوليدي في تصميم المناهج الجامعية"
@@ -58,5 +53,10 @@
     "cat": "curriculum",
     "keywordEn": "active learning and flipped classroom models in universities",
     "keywordAr": "التعلم النشط واستراتيجية الصف المقلوب في التعليم الجامعي"
+  },
+  {
+    "cat": "training",
+    "keywordEn": "building digital trainer competencies tot in the ai era",
+    "keywordAr": "بناء كفايات المدرب الرقمي المعتمد في عصر الذكاء الاصطناعي"
   }
 ]
